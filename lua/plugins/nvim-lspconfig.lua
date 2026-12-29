@@ -13,6 +13,10 @@ return {
         mason = false,
         cmd = { vim.fn.expand("~/.local/share/mise/shims/rubocop"), "--lsp" },
       },
+      shopify_theme_ls = {
+        mason = false,
+        cmd = { vim.fn.expand("~/.local/share/mise/shims/shopify"), "theme", "language-server" },
+      },
     },
   },
 }

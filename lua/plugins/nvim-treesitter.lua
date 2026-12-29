@@ -12,6 +12,7 @@ return {
         "jsdoc",
         "json",
         "jsonc",
+        "liquid",
         "lua",
         "luadoc",
         "luap",
